@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos</title>
+    <style>
+            body{
+                font-family: "Arial";
+                line-height: 1.5;
+            }
+
+            img{
+                width: 100%;
+                max-width: 600px;
+            }
+
+            a{
+                text-decoration: none
+            }
+        </style>
+</head>
+<body>
+    <h1>🎉 Inscrição para Eventos Tecnológicos</h1>
+    <p>Preencha o formulário abaixo para participar de nossos eventos. Todos os campos são importantes para organização e logística.</p>
+    <hr>
+
+    <form action="">
+        <fieldset>
+            <legend>Informações Pessoais</legend>
+            
+            <label for="nome">Nome Completo: </label> <br>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo">
+            <br>
+            <br>
+            <label for="email">E-mail: </label> <br>
+            <input type="email" id="email" name="email" placeholder="seu@email.com">
+            <br>
+            <br>
+            <label for="telefone">Telefone:</label> <br>
+            <input type="tel" id="telefone" name="telefone" placeholder="(99) 99999-9999">
+            <br>
+            <br>
+            <label for="idade" >Idade:</label> <br>
+            <input type="number" id="idade" name="idade" min="0" style="width: 60px;">
+        </fieldset>
+        
+        <br>
+        <fieldset>
+            <legend>Endereço</legend>
+
+            <label for="rua">Rua:</label> <br>
+            <input type="text" id="rua" name="rua">
+            <br>
+            <br>
+            <label for="cidade">Cidade:</label><br>
+            <input type="text" id="cidade" name="cidade">
+            <br>
+            <br>
+      <label for="estado">Estado:</label> <br>
+      <select id="estado" name="estado">
+        <option value="">Selecione...</option>
+        <option value="AC">Acre</option>
+        <option value="AL">Alagoas</option>
+        <option value="AP">Amapá</option>
+        <option value="AM">Amazonas</option>
+        <option value="BA">Bahia</option>
+        <option value="CE">Ceará</option>
+        <option value="DF">Distrito Federal</option>
+        <option value="ES">Espírito Santo</option>
+        <option value="GO">Goiás</option>
+        <option value="MA">Maranhão</option>
+        <option value="MT">Mato Grosso</option>
+        <option value="MS">Mato Grosso do Sul</option>
+        <option value="MG">Minas Gerais</option>
+        <option value="PA">Pará</option>
+        <option value="PB">Paraíba</option>
+        <option value="PR">Paraná</option>
+        <option value="PE">Pernambuco</option>
+        <option value="PI">Piauí</option>
+        <option value="RJ">Rio de Janeiro</option>
+        <option value="RN">Rio Grande do Norte</option>
+        <option value="RS">Rio Grande do Sul</option>
+        <option value="RO">Rondônia</option>
+        <option value="RR">Roraima</option>
+        <option value="SC">Santa Catarina</option>
+        <option value="SP">São Paulo</option>
+        <option value="SE">Sergipe</option>
+        <option value="TO">Tocantins</option>
+      </select>
+      <br>
+      <br>
+      <label for="cep">CEP:</label> <br>
+      <input type="text" id="cep" name="cep" placeholder="00000-000">
+        </fieldset>
+      <br>
+        <fieldset>
+            <legend>Experiência e Conhecimento </legend>
+        <p>Nível de Conhecimento em Tecnologia:</p>
+      <label>
+        <input type="radio" name="nivel" value="iniciante">
+        Iniciante
+      </label>
+      <br>
+      <label>
+        <input type="radio" name="nivel" value="intermediario">
+        Intermediário
+      </label>
+      <br>
+      <label>
+        <input type="radio" name="nivel" value="avancado">
+        Avançado
+      </label>
+
+      <p>Áreas de Interesse: </p>
+
+      <label>
+        <input type="checkbox" name="interesse" value="html">
+        HTML
+      </label>
+      <br>
+      <label>
+        <input type="checkbox" name="interesse" value="css">
+        CSS
+      </label>
+      <br>
+      <label>
+        <input type="checkbox" name="interesse" value="javascript">
+        JavaScript
+      </label><br>
+      <label>
+        <input type="checkbox" name="interesse" value="python">
+        Python
+      </label>
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>Detalhes do Evento</legend>
+        <label for="tipodeevento">Tipo de Evento:</label> <br>
+      <select id="tipodeevento" name="tipodeevento">
+        <option value="">Selecione...</option>
+        <option value="">Workshop</option>
+        <option value=""> Palestra</option>
+        <option value="">Seminário</option>
+        <option value="">Curso</option>
+     </select>
+     <br>
+     <br>
+        <label for="Data">Data:</label>
+        <br>
+        <input type="date" id="Data" name="Data">
+        <br>
+        <br>
+        <label for="Hora">Hora de Início:</label>
+        <br>
+        <input type="time" id="Hora" name="Hora">
+        <br>
+        <br>
+        <label for="participantes" >Participantes:</label> <br>
+            <input type="number" id="participantes" name="participantes" min="0" style="width: 60px;">
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>Preferências e Notificações</legend>
+            <label>
+                <input type="radio" name="forma" value="online">
+            Online
+            </label>
+            <br>
+            <label>
+                <input type="radio" name="forma" value="presencial">
+            Presencial
+            </label>
+            <br>
+            <br>
+            <label for="horario">Horário Preferido:</label> <br>
+            <select id="horario" name="horario">
+                <option value="">Selecione...</option>
+                <option value="manha">Manhã</option>
+                <option value="tarde">Tarde</option>
+                <option value="noite">Noite</option>
+            </select><br><br>
+
+            <input type="checkbox" id="novidades" name="novidades">
+            <label for="novidades">Quero receber novidades e newsletters</label>
+        </fieldset>
+            <br>
+
+        <fieldset>
+            <legend>Upload de Arquivos</legend>
+             <label for="curriculo">Enviar Currículo (PDF):</label><br>
+      <input type="file" id="curriculo" name="curriculo" accept=".pdf">
+      <br>
+      <br>
+      <label for="portfolio">Portfólio (opcional):</label><br>
+      <input type="file" id="portfolio" name="portfolio" accept=".pdf,.doc,.docx,.jpg,.png">
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>Observações</legend>
+            <label for="mensagem">Mensagem:</label><br>
+        <textarea id="mensagem" name="mensagem" rows="4" cols="40" placeholder="Escreva qualquer observação ou comentário"></textarea>
+        </fieldset>
+        <br>
+
+    <button type="submit">Enviar Inscrição</button>
+    </form>
+        
+
+    <footer>
+        <center>
+            <br>
+            <a href="index.html">Voltar ao Home ➡</a>
+        </center>
+    </footer>
+</body>
+</html>
